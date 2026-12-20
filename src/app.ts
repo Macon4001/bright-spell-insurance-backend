@@ -252,3 +252,9 @@ export function createApp(options: AppOptions = {}) {
 
   return { app, store };
 }
+
+/**
+ * A ready-made app. Vercel deploys this file (it looks for src/app.ts first) and serves its
+ * default export; locally, server.ts listens on a port with the same app.
+ */
+export default createApp().app;
